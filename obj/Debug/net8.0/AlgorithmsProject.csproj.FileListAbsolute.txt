@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\bin\Debug\net8.0\AlgorithmsProject.exe
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\bin\Debug\net8.0\AlgorithmsProject.deps.json
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\bin\Debug\net8.0\AlgorithmsProject.runtimeconfig.json
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\bin\Debug\net8.0\AlgorithmsProject.dll
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\bin\Debug\net8.0\AlgorithmsProject.pdb
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\obj\Debug\net8.0\AlgorithmsProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\obj\Debug\net8.0\AlgorithmsProject.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\obj\Debug\net8.0\AlgorithmsProject.AssemblyInfo.cs
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\obj\Debug\net8.0\AlgorithmsProject.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\obj\Debug\net8.0\AlgorithmsProject.dll
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\obj\Debug\net8.0\refint\AlgorithmsProject.dll
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\obj\Debug\net8.0\AlgorithmsProject.pdb
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\obj\Debug\net8.0\AlgorithmsProject.genruntimeconfig.cache
+C:\Users\User\source\repos\AlgorithmsProject\AlgorithmsProject\obj\Debug\net8.0\ref\AlgorithmsProject.dll
